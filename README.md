@@ -63,6 +63,7 @@
 - **Whisper** — transcription
 - [**AI for Professional Vocal Processing**](https://sikho.ai/course/ai-for-professional-vocal-processing-and-tuning)
 - [**Logic Pro X with AI Tools**](https://sikho.ai/course/logic-pro-x-with-ai-tools-for-music-production)
+- [**ReMynd**](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Audience + Distribution
 
